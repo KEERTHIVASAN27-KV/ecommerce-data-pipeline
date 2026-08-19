@@ -1,0 +1,25 @@
+# Example profiles.yml (this file lives in ~/.dbt/profiles.yml locally, NOT
+# committed with real credentials - this is a template only).
+ecommerce_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      role: ECOM_DBT_TRANSFORMER
+      authenticator: externalbrowser   # SSO in dev; key-pair auth in CI (see .github/workflows)
+      database: ECOM_DB
+      warehouse: ECOM_ETL_WH
+      schema: staging
+      threads: 4
+    prod:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_SVC_USER') }}"
+      role: ECOM_DBT_TRANSFORMER
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH') }}"
+      database: ECOM_DB
+      warehouse: ECOM_ETL_WH
+      schema: staging
+      threads: 8

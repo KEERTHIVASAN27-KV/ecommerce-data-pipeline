@@ -1,0 +1,81 @@
+-- ============================================================================
+-- 05_grants_governance.sql
+-- RBAC model + column-level security (PII masking) + row access policy.
+-- Run as SECURITYADMIN / ACCOUNTADMIN where noted.
+-- ============================================================================
+
+USE ROLE SECURITYADMIN;
+
+-- --- Role hierarchy ----------------------------------------------------
+CREATE ROLE IF NOT EXISTS ECOM_LOADER;      -- used by the Databricks/orchestrator service account
+CREATE ROLE IF NOT EXISTS ECOM_DBT_TRANSFORMER;  -- used by the dbt Cloud / dbt CLI service account
+CREATE ROLE IF NOT EXISTS ECOM_ANALYST;     -- BI tools, analysts - marts only, masked PII
+CREATE ROLE IF NOT EXISTS ECOM_ADMIN;       -- data eng team - full access
+
+GRANT ROLE ECOM_LOADER TO ROLE ECOM_ADMIN;
+GRANT ROLE ECOM_DBT_TRANSFORMER TO ROLE ECOM_ADMIN;
+GRANT ROLE ECOM_ANALYST TO ROLE ECOM_ADMIN;
+GRANT ROLE ECOM_ADMIN TO ROLE SYSADMIN;
+
+-- --- Warehouse usage -----------------------------------------------------
+GRANT USAGE ON WAREHOUSE ECOM_ETL_WH TO ROLE ECOM_LOADER;
+GRANT USAGE ON WAREHOUSE ECOM_ETL_WH TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT USAGE ON WAREHOUSE ECOM_BI_WH TO ROLE ECOM_ANALYST;
+
+-- --- Loader: write RAW only ----------------------------------------------
+GRANT USAGE ON DATABASE ECOM_DB TO ROLE ECOM_LOADER;
+GRANT USAGE ON SCHEMA ECOM_DB.RAW TO ROLE ECOM_LOADER;
+GRANT INSERT, SELECT ON ALL TABLES IN SCHEMA ECOM_DB.RAW TO ROLE ECOM_LOADER;
+GRANT INSERT, SELECT ON FUTURE TABLES IN SCHEMA ECOM_DB.RAW TO ROLE ECOM_LOADER;
+GRANT USAGE ON STAGE ECOM_DB.RAW.CURATED_STAGE TO ROLE ECOM_LOADER;
+
+-- --- dbt: read RAW, full control over STAGING/MARTS -----------------------
+GRANT USAGE ON DATABASE ECOM_DB TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT USAGE ON SCHEMA ECOM_DB.RAW TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT SELECT ON ALL TABLES IN SCHEMA ECOM_DB.RAW TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT ALL ON SCHEMA ECOM_DB.STAGING TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT ALL ON SCHEMA ECOM_DB.MARTS TO ROLE ECOM_DBT_TRANSFORMER;
+GRANT ALL ON SCHEMA ECOM_DB.AUDIT TO ROLE ECOM_DBT_TRANSFORMER;
+
+-- --- Analyst: read-only on MARTS, no RAW/STAGING access -------------------
+GRANT USAGE ON DATABASE ECOM_DB TO ROLE ECOM_ANALYST;
+GRANT USAGE ON SCHEMA ECOM_DB.MARTS TO ROLE ECOM_ANALYST;
+GRANT SELECT ON ALL TABLES IN SCHEMA ECOM_DB.MARTS TO ROLE ECOM_ANALYST;
+GRANT SELECT ON FUTURE TABLES IN SCHEMA ECOM_DB.MARTS TO ROLE ECOM_ANALYST;
+
+-- ============================================================================
+-- Column-level security: mask PII for anyone without ECOM_ADMIN
+-- ============================================================================
+USE ROLE ECOM_ADMIN;
+
+CREATE OR REPLACE MASKING POLICY ECOM_DB.RAW.EMAIL_MASK AS (val STRING) RETURNS STRING ->
+  CASE
+    WHEN CURRENT_ROLE() IN ('ECOM_ADMIN') THEN val
+    ELSE REGEXP_REPLACE(val, '^(.).*(@.*)$', '\\1***\\2')
+  END;
+
+CREATE OR REPLACE MASKING POLICY ECOM_DB.RAW.PHONE_MASK AS (val STRING) RETURNS STRING ->
+  CASE
+    WHEN CURRENT_ROLE() IN ('ECOM_ADMIN') THEN val
+    ELSE 'XXX-XXX-' || RIGHT(val, 4)
+  END;
+
+ALTER TABLE ECOM_DB.RAW.CUSTOMERS MODIFY COLUMN email SET MASKING POLICY ECOM_DB.RAW.EMAIL_MASK;
+ALTER TABLE ECOM_DB.RAW.CUSTOMERS MODIFY COLUMN phone SET MASKING POLICY ECOM_DB.RAW.PHONE_MASK;
+
+-- Same masking policies get applied to the dbt-built MARTS.dim_customers
+-- (see dbt_ecommerce/models/marts/dim_customers.sql post-hook).
+
+-- --- Audit table for load + dbt run metadata -------------------------------
+CREATE TABLE IF NOT EXISTS ECOM_DB.AUDIT.LOAD_LOG (
+    log_id        NUMBER AUTOINCREMENT,
+    table_name    STRING,
+    rows_loaded   NUMBER,
+    loaded_at     TIMESTAMP_NTZ
+);
+
+-- --- Object tagging for data classification (governance requirement) ------
+CREATE OR REPLACE TAG ECOM_DB.RAW.PII_CLASSIFICATION;
+ALTER TABLE ECOM_DB.RAW.CUSTOMERS MODIFY COLUMN email SET TAG ECOM_DB.RAW.PII_CLASSIFICATION = 'PII_HIGH';
+ALTER TABLE ECOM_DB.RAW.CUSTOMERS MODIFY COLUMN phone SET TAG ECOM_DB.RAW.PII_CLASSIFICATION = 'PII_HIGH';
+ALTER TABLE ECOM_DB.RAW.CUSTOMERS MODIFY COLUMN full_name SET TAG ECOM_DB.RAW.PII_CLASSIFICATION = 'PII_MEDIUM';

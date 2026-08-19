@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: One row per customer with lifetime order stats and status segmentation.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: customer_status
+        tests:
+          - accepted_values:
+              values: ['never_ordered', 'active', 'at_risk', 'churned']
+
+  - name: dim_products
+    description: One row per product with lifetime sales performance.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+
+  - name: fct_orders
+    description: Order-line grain fact table. Join key for most downstream marts.
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: line_amount
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+
+  - name: mart_daily_sales
+    description: Daily revenue / order count / AOV trend for the ops review deck.
+    columns:
+      - name: order_day
+        tests: [unique, not_null]
+
+  - name: mart_category_performance
+    description: Category-level revenue, return rate and units sold.
+    columns:
+      - name: category
+        tests: [unique, not_null]
+
+  - name: mart_customer_ltv
+    description: Customer segmentation by order frequency and churn status.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]

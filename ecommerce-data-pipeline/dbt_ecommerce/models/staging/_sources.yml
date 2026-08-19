@@ -1,0 +1,55 @@
+version: 2
+
+sources:
+  - name: ecom_raw
+    database: ECOM_DB
+    schema: RAW
+    description: >
+      Tables loaded by COPY INTO from the Databricks Gold/Silver Parquet
+      export (snowflake/04_copy_into_raw.sql). Data is already deduplicated
+      and null-handled by the Databricks silver_cleaning notebook - dbt
+      still re-tests the critical invariants below as a second line of
+      defense (defense-in-depth, not blind trust).
+    loaded_at_field: _loaded_at
+    freshness:
+      warn_after: {count: 30, period: hour}
+      error_after: {count: 48, period: hour}
+    tables:
+      - name: customers
+        columns:
+          - name: customer_id
+            tests: [unique, not_null]
+          - name: email
+            tests: [unique, not_null]
+      - name: products
+        columns:
+          - name: product_id
+            tests: [unique, not_null]
+          - name: unit_price
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 0
+      - name: orders
+        columns:
+          - name: order_id
+            tests: [unique, not_null]
+          - name: customer_id
+            tests:
+              - not_null
+              - relationships:
+                  to: source('ecom_raw', 'customers')
+                  field: customer_id
+      - name: order_items
+        columns:
+          - name: order_item_id
+            tests: [unique, not_null]
+          - name: quantity
+            tests:
+              - not_null
+              - dbt_utils.accepted_range:
+                  min_value: 0
+      - name: reviews
+        columns:
+          - name: review_id
+            tests: [unique, not_null]

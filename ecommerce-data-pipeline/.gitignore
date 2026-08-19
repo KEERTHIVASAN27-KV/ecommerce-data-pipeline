@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+target/
+dbt_packages/
+logs/
+*.log
+.env
+profiles.yml
+data/raw/_profile_report.json
+data/raw/_cleaning_simulation_results.json
+data/raw/_generation_stats.json

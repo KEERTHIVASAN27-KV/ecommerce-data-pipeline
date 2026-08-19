@@ -1,0 +1,51 @@
+{
+  "name": "ecommerce_pipeline_daily",
+  "schedule": {
+    "quartz_cron_expression": "0 0 3 * * ?",
+    "timezone_id": "UTC"
+  },
+  "email_notifications": {
+    "on_failure": ["data-eng-oncall@example.com"]
+  },
+  "tasks": [
+    {
+      "task_key": "bronze_ingestion",
+      "notebook_task": { "notebook_path": "/Repos/ecommerce-data-pipeline/databricks/01_bronze_ingestion" },
+      "new_cluster": { "spark_version": "14.3.x-scala2.12", "node_type_id": "i3.xlarge", "num_workers": 2 }
+    },
+    {
+      "task_key": "silver_cleaning",
+      "depends_on": [{ "task_key": "bronze_ingestion" }],
+      "notebook_task": { "notebook_path": "/Repos/ecommerce-data-pipeline/databricks/02_silver_cleaning" },
+      "new_cluster": { "spark_version": "14.3.x-scala2.12", "node_type_id": "i3.xlarge", "num_workers": 2 }
+    },
+    {
+      "task_key": "data_quality_gate",
+      "depends_on": [{ "task_key": "silver_cleaning" }],
+      "notebook_task": { "notebook_path": "/Repos/ecommerce-data-pipeline/databricks/data_quality_checks" },
+      "new_cluster": { "spark_version": "14.3.x-scala2.12", "node_type_id": "i3.xlarge", "num_workers": 1 }
+    },
+    {
+      "task_key": "gold_aggregation_and_export",
+      "depends_on": [{ "task_key": "data_quality_gate" }],
+      "notebook_task": { "notebook_path": "/Repos/ecommerce-data-pipeline/databricks/03_gold_aggregation" },
+      "new_cluster": { "spark_version": "14.3.x-scala2.12", "node_type_id": "i3.xlarge", "num_workers": 2 }
+    },
+    {
+      "task_key": "snowflake_copy_into",
+      "depends_on": [{ "task_key": "gold_aggregation_and_export" }],
+      "sql_task": {
+        "warehouse_id": "ECOM_ETL_WH",
+        "file": { "path": "/Repos/ecommerce-data-pipeline/snowflake/04_copy_into_raw.sql" }
+      }
+    },
+    {
+      "task_key": "dbt_build",
+      "depends_on": [{ "task_key": "snowflake_copy_into" }],
+      "dbt_task": {
+        "project_directory": "/Repos/ecommerce-data-pipeline/dbt_ecommerce",
+        "commands": ["dbt deps", "dbt build --target prod"]
+      }
+    }
+  ]
+}

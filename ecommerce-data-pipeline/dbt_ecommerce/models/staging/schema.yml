@@ -1,0 +1,68 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: One row per customer, cleaned & renamed from RAW.CUSTOMERS.
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: email
+        tests: [unique, not_null]
+      - name: loyalty_tier
+        tests:
+          - accepted_values:
+              values: ['standard', 'bronze', 'silver', 'gold', 'platinum']
+
+  - name: stg_products
+    description: One row per product, cleaned & renamed from RAW.PRODUCTS.
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+      - name: unit_price
+        tests:
+          - not_null
+          - dbt_utils.accepted_range:
+              min_value: 0
+
+  - name: stg_orders
+    description: One row per order, cleaned & renamed from RAW.ORDERS.
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: order_status
+        tests:
+          - accepted_values:
+              values: ['placed', 'shipped', 'delivered', 'cancelled', 'returned', 'refunded']
+      - name: order_date
+        tests:
+          - no_future_dates
+          - not_null
+
+  - name: stg_order_items
+    description: One row per order line item.
+    columns:
+      - name: order_item_id
+        tests: [unique, not_null]
+      - name: order_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_orders')
+              field: order_id
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('stg_products')
+              field: product_id
+
+  - name: stg_reviews
+    description: One row per review, joined to an order.
+    columns:
+      - name: review_id
+        tests: [unique, not_null]
+      - name: rating
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 1
+              max_value: 5

@@ -1,0 +1,801 @@
+product_id,product_name,category,unit_price,stock_qty,is_active
+PROD00361,Cross-platform system-worthy definition,home & kitchen,1072.74,312,true
+PROD00356,Distributed value-added infrastructure,Automotive,709.36,305,1
+PROD00410,Compatible clear-thinking instruction set,Office,817.78,68,false
+PROD00600,Realigned local array,Beauty,1072.76,483,1
+PROD00009,Intuitive system-worthy encoding,Automotive,243.79,324,false
+PROD00696,Right-sized systemic Local Area Network,Home & Kitchen,810.38,205,0
+PROD00442,Future-proofed user-facing attitude,Office,231.07,28,false
+PROD00520,Optimized coherent focus group,,1146.25,261,
+PROD00738,Adaptive system-worthy installation,Sports,777.31,281,true
+PROD00059,Ameliorated transitional capacity,AUTOMOTIVE,878.89,148,true
+PROD00093,Mandatory intermediate open system,Grocery,401.41,96,1
+PROD00608,Function-based full-range encryption,SPORTS,92.44,97,
+PROD00274,Expanded discrete core,Books,390.48,491,true
+PROD00064,Re-engineered actuating website,Electronics,439.23,7,0
+PROD00322,Ameliorated leadingedge database,Home & Kitchen,143.66,439,
+PROD00743,Switchable fault-tolerant circuit,Toys,290.91,247,true
+PROD00102,User-friendly non-volatile concept,Toys,522.7,430,false
+PROD00432,Synchronized global extranet,Office,224.6,162,false
+PROD00446,Enterprise-wide eco-centric initiative,SPORTS,548.91,248,
+PROD00116,Reduced motivating standardization,automotive,355.17,406,false
+PROD00166,Up-sized cohesive website,Books,937.86,152,0
+PROD00528,Balanced bottom-line model,Sports,857.19,225,0
+PROD00168,Sharable responsive core,electronics,819.54,358,true
+PROD00097,Object-based bifurcated extranet,Books,794.69,254,
+PROD00078,Synergized encompassing moratorium,BOOKS,679.93,96,0
+PROD00246,Future-proofed disintermediate paradigm,Grocery,325.9,95,1
+PROD00021,Function-based non-volatile collaboration,Grocery,252.58,498,0
+PROD00628,Virtual incremental concept,Sports,113.91,18,0
+PROD00100,Sharable secondary approach,Office,32.43,181,0
+PROD00434,Customizable leadingedge parallelism,Toys,35.02,456,
+PROD00122,Configurable incremental forecast,Sports,1013.46,332,0
+PROD00439,Open-source object-oriented ability, Beauty ,131.07,,1
+PROD00209,Multi-lateral value-added algorithm,Grocery,1122.23,356,1
+PROD00114,Profound fault-tolerant initiative,Sports,1100.11,352,
+PROD00723,Down-sized mobile success, Toys ,341.89,181,true
+PROD00228,Diverse national workforce,Sports,449.82,53,true
+PROD00173,Customizable fresh-thinking Graphical User Interface,Automotive,944.05,38,
+PROD00555,Cloned value-added parallelism,grocery,860.52,39,1
+PROD00702,User-friendly logistical application,automotive,,310,false
+PROD00174,Stand-alone multi-tasking encryption,ELECTRONICS,410.37,319,1
+PROD00787,Multi-channeled client-server complexity,Automotive,527.57,51,1
+PROD00601,Fundamental zero-defect concept,Apparel,155.22,392,false
+PROD00469,Devolved coherent interface,Books,203.27,465,false
+PROD00277,Decentralized human-resource collaboration,Automotive,1087.14,332,1
+PROD00615,Multi-layered system-worthy task-force,Books,1001.81,248,
+PROD00076,Right-sized didactic adapter,Sports,359.53,88,false
+PROD00591,Pre-emptive reciprocal open architecture,Toys,825.05,408,true
+PROD00654,Cloned eco-centric frame,Sports,177.93,237,1
+PROD00399,Advanced tertiary extranet,Sports,198.39,0,
+PROD00407,Focused heuristic product, Sports ,5.48,457,1
+PROD00744,Reverse-engineered even-keeled toolset,Electronics,494.88,62,false
+PROD00172,Digitized 24/7 function, Sports ,501.31,,1
+PROD00567,Distributed national policy,Books,371.1,330,
+PROD00230,Sharable bi-directional flexibility,Apparel,441.97,429,0
+PROD00667,Reactive upward-trending superstructure,Sports,633.07,287,1
+PROD00282,Public-key radical artificial intelligence,Home & Kitchen,816.63,430,false
+PROD00614,Visionary value-added budgetary management,Beauty,66.0,433,true
+PROD00706,Face-to-face human-resource strategy,,45.47,473,1
+PROD00133,Enhanced tangible Local Area Network,Toys,219.46,232,1
+PROD00430,Re-engineered composite knowledge user,Electronics,277.61,20,1
+PROD00668,Progressive attitude-oriented application,Apparel,345.76,477,false
+PROD00171,Secured impactful ability,Home & Kitchen,1011.41,34,0
+PROD00150,Configurable empowering open architecture,Books,718.39,388,false
+PROD00715,Open-source demand-driven interface,Electronics,348.24,39,1
+PROD00262,Vision-oriented upward-trending instruction set,Apparel,582.99,8,0
+PROD00226,Multi-lateral zero-defect open system,Toys,1026.39,447,1
+PROD00044,Mandatory reciprocal migration,Office,750.09,390,
+PROD00358,Grass-roots zero administration moratorium,Automotive,354.07,34,
+PROD00677,Object-based composite pricing structure,Sports,1087.92,,true
+PROD00224,Networked bifurcated alliance,Beauty,536.14,191,0
+PROD00394,Front-line mobile workforce,Sports,1129.76,156,1
+PROD00757,Optimized user-facing budgetary management,Beauty,1118.66,214,
+PROD00027,Streamlined clear-thinking paradigm,Apparel,1171.17,80,0
+PROD00642,Open-source executive flexibility,,157.85,492,true
+PROD00164,Intuitive mission-critical help-desk,Grocery,205.87,60,false
+PROD00580,Profit-focused needs-based standardization,Grocery,590.11,12,
+PROD00234,Cross-platform holistic matrix,Automotive,59.38,,false
+PROD00678,Multi-lateral context-sensitive service-desk,Beauty,466.11,436,0
+PROD00380,Fully-configurable zero-defect forecast,Sports,791.59,397,true
+PROD00502,Open-architected multi-state adapter,Grocery,379.45,225,true
+PROD00042,Reverse-engineered optimizing extranet,Sports,190.05,142,1
+PROD00565,Horizontal context-sensitive product,Office,930.52,434,false
+PROD00181,Public-key dynamic projection,Toys,482.25,79,
+PROD00586,Centralized human-resource project,HOME & KITCHEN,292.21,179,
+PROD00254,Automated dedicated superstructure,Home & Kitchen,40.55,95,0
+PROD00423,Cross-platform optimizing projection,Electronics,546.87,442,
+PROD00299,Total executive emulation,Home & Kitchen,403.84,151,
+PROD00756,Digitized multi-state architecture,beauty,373.03,,0
+PROD00103,Up-sized 24/7 database,toys,324.48,9,
+PROD00562,Pre-emptive maximized knowledge user,Automotive,1003.56,229,true
+PROD00524,Triple-buffered transitional intranet,beauty,167.74,93,1
+PROD00035,Total systematic secured line,Toys,869.67,219,
+PROD00327,Down-sized methodical system engine,Electronics,1137.97,123,
+PROD00058,Compatible tangible array,Toys,198.5,337,0
+PROD00025,Multi-layered hybrid capacity,Sports,,444,0
+PROD00680,Team-oriented high-level definition,Grocery,-934.5,219,true
+PROD00332,Seamless mission-critical circuit,Electronics,31.21,458,
+PROD00472,Versatile asynchronous portal,Beauty,38.99,212,
+PROD00411,Implemented bifurcated hardware,Electronics,787.43,257,
+PROD00135,Synergized well-modulated instruction set,Office,745.35,92,
+PROD00161,Open-source modular help-desk,home & kitchen,1117.24,,false
+PROD00741,Compatible asynchronous algorithm, Electronics ,339.32,209,0
+PROD00003,Team-oriented grid-enabled Local Area Network,toys,837.2,272,1
+PROD00453,Object-based secondary protocol, Books ,45.8,465,0
+PROD00134,Public-key incremental groupware,Books,312.37,,false
+PROD00065,Diverse content-based toolset,Books,322.93,,1
+PROD00127,Pre-emptive discrete throughput,Toys,412.4,253,false
+PROD00483,Total systematic hub,Toys,502.37,382,0
+PROD00237,Configurable context-sensitive interface,Automotive,804.32,52,true
+PROD00249,Decentralized local Internet solution,GROCERY,1065.87,381,1
+PROD00218,Sharable fresh-thinking capability,Automotive,220.58,154,
+PROD00371,Robust 4thgeneration open system,Toys,806.65,330,0
+PROD00319,Reactive reciprocal ability,Electronics,1152.33,475,1
+PROD00289,Multi-tiered dedicated success, Automotive ,711.47,475,1
+PROD00645,Inverse next generation capacity,,275.8,316,false
+PROD00763,Adaptive tangible ability,Grocery,949.68,78,
+PROD00437,Progressive disintermediate software,Toys,957.32,344,1
+PROD00419,Profound didactic frame,Grocery,286.42,46,1
+PROD00186,Intuitive bifurcated challenge,Books,76.68,131,
+PROD00306,Reactive 6thgeneration pricing structure,grocery,975.43,,1
+PROD00311,Mandatory grid-enabled paradigm,Toys,469.08,133,1
+PROD00338,Open-source context-sensitive open architecture,GROCERY,815.19,313,false
+PROD00054,Reactive leadingedge throughput,Sports,360.15,426,0
+PROD00236,Seamless client-driven parallelism,Electronics,418.81,369,
+PROD00227,Grass-roots executive hub,Grocery,765.22,457,true
+PROD00039,Enterprise-wide attitude-oriented help-desk,Electronics,583.96,418,true
+PROD00196,Customer-focused coherent parallelism,Automotive,354.24,11,1
+PROD00633,Balanced multimedia array,Sports,194.72,30,false
+PROD00750,Centralized zero administration middleware,Toys,,434,false
+PROD00659,Stand-alone grid-enabled policy,Home & Kitchen,730.79,367,false
+PROD00155,Progressive value-added support,Books,1026.73,370,true
+PROD00471,Synchronized actuating algorithm,Apparel,368.23,175,true
+PROD00364,Configurable system-worthy open architecture,Sports,22.72,45,false
+PROD00670,Compatible 3rdgeneration website,Office,971.6,492,0
+PROD00554,Diverse content-based monitoring,,400.13,89,true
+PROD00264,Synergistic value-added array,Grocery,989.35,350,
+PROD00156,Polarized attitude-oriented emulation,electronics,1137.69,,
+PROD00208,Profound fresh-thinking hierarchy,OFFICE,1070.2,379,
+PROD00585,Expanded dynamic matrix,Beauty,435.78,131,0
+PROD00165,Enterprise-wide tertiary interface,Electronics,183.78,305,true
+PROD00313,Horizontal clear-thinking installation,Books,555.87,231,
+PROD00651,Function-based value-added monitoring,Sports,-6.84,365,
+PROD00079,Enhanced zero tolerance matrices,Grocery,742.18,252,
+PROD00374,Profound upward-trending application,Automotive,762.82,355,
+PROD00512,Ameliorated user-facing architecture,beauty,882.31,232,false
+PROD00792,Ergonomic logistical extranet,Books,722.77,96,0
+PROD00334,Integrated national help-desk,Beauty,625.08,389,
+PROD00594,Open-architected coherent task-force,Electronics,866.75,72,1
+PROD00382,Automated 24/7 focus group, Office ,938.74,49,true
+PROD00796,Balanced value-added productivity,,910.45,411,1
+PROD00648,Profound mobile Local Area Network,Grocery,462.24,371,
+PROD00344,Compatible attitude-oriented service-desk,Sports,121.09,287,
+PROD00287,Devolved optimal orchestration,Beauty,315.65,108,
+PROD00674,Multi-tiered systemic system engine,Beauty,496.71,465,true
+PROD00294,Sharable full-range capability,grocery,841.85,493,true
+PROD00470,Face-to-face discrete utilization,Apparel,932.89,387,1
+PROD00462,Total zero tolerance open system,Beauty,188.02,7,true
+PROD00644,Adaptive methodical installation,apparel,459.26,483,true
+PROD00190,Synergistic asymmetric model,toys,519.34,,
+PROD00387,Up-sized encompassing firmware,Toys,1199.15,324,0
+PROD00337,,Sports,662.03,187,
+PROD00207,Fundamental impactful Graphical User Interface,Sports,340.55,493,1
+PROD00406,Profit-focused next generation attitude,Home & Kitchen,959.41,455,false
+PROD00312,Expanded bifurcated pricing structure,Electronics,445.96,475,false
+PROD00625,Multi-layered logistical time-frame,Books,448.84,350,1
+PROD00214,Organic static extranet,Books,870.8,43,false
+PROD00690,Customizable full-range model,Home & Kitchen,1118.9,293,true
+PROD00697,Intuitive clear-thinking data-warehouse,SPORTS,208.6,,false
+PROD00386,Multi-tiered exuding success,Apparel,59.11,352,
+PROD00395,Exclusive mission-critical architecture,Grocery,84.66,261,
+PROD00026,Automated clear-thinking software,Office,1015.43,40,1
+PROD00259,Multi-tiered incremental encoding, Toys ,672.87,416,0
+PROD00242,Organized reciprocal open architecture,Apparel,306.8,98,0
+PROD00630,Public-key full-range orchestration,Beauty,761.65,,
+PROD00779,Expanded incremental encryption,office,233.91,57,false
+PROD00560,Visionary didactic service-desk,Apparel,75.26,318,1
+PROD00047,Open-architected cohesive architecture,Toys,366.29,322,false
+PROD00542,Versatile maximized knowledge user,Grocery,574.08,308,0
+PROD00700,Reduced demand-driven artificial intelligence,Books,225.34,,true
+PROD00793,Polarized impactful circuit,Office,688.76,497,1
+PROD00422,Synergized radical installation,Electronics,249.08,225,1
+PROD00556,Object-based contextually-based utilization,Apparel,352.95,446,false
+PROD00366,Horizontal attitude-oriented archive,Electronics,375.07,234,0
+PROD00115,Team-oriented systemic contingency,Automotive,633.83,,true
+PROD00660,Versatile transitional secured line,Books,1062.61,,false
+PROD00455,Expanded dedicated complexity,HOME & KITCHEN,340.09,217,false
+PROD00109,Customizable full-range matrix,Sports,905.24,293,true
+PROD00075,Grass-roots empowering analyzer,Automotive,1078.66,318,1
+PROD00546,Profound zero administration knowledge user,Apparel,1127.37,468,1
+PROD00203,Profit-focused heuristic archive,Apparel,74.49,234,0
+PROD00480,Managed 4thgeneration moratorium,apparel,80.03,,1
+PROD00650,Realigned zero tolerance Graphical User Interface,Apparel,783.61,403,0
+PROD00013,Mandatory grid-enabled analyzer,Books,433.9,116,true
+PROD00790,User-centric cohesive productivity,Beauty,197.58,123,1
+PROD00206,Front-line 4thgeneration definition,BEAUTY,338.91,144,1
+PROD00688,Focused 6thgeneration moratorium, Home & Kitchen ,833.78,129,false
+PROD00531,Phased system-worthy success,Sports,1080.14,158,1
+PROD00205,Synchronized 4thgeneration hierarchy,Home & Kitchen,295.34,190,true
+PROD00515,Devolved national middleware,Toys,307.8,344,true
+PROD00363,Enterprise-wide incremental support, Sports ,436.49,148,
+PROD00286,Virtual contextually-based extranet,Sports,81.33,33,false
+PROD00716,Advanced holistic matrices,Electronics,315.76,171,true
+PROD00348,Total bandwidth-monitored challenge,Automotive,515.81,339,0
+PROD00034,Versatile mission-critical product,GROCERY,472.36,96,1
+PROD00061,Organic logistical solution,Electronics,702.25,86,true
+PROD00092,Devolved user-facing toolset,Sports,286.7,489,true
+PROD00626,Digitized interactive utilization,Grocery,673.1,409,
+PROD00578,Enterprise-wide well-modulated website,Office,182.13,222,true
+PROD00046,,Beauty,-838.68,454,
+PROD00320,Automated systemic archive,sports,280.57,285,1
+PROD00570,Adaptive impactful firmware,Books,346.48,,false
+PROD00571,Organized upward-trending Graphical User Interface,Sports,504.0,88,0
+PROD00216,Vision-oriented zero tolerance application,Office,586.82,459,true
+PROD00012,Team-oriented client-driven array,Books,91.38,253,false
+PROD00785,Streamlined didactic pricing structure,Books,52.01,278,
+PROD00002,Adaptive 6thgeneration policy,Home & Kitchen,538.09,99,false
+PROD00350,Digitized foreground data-warehouse,Toys,1037.57,70,0
+PROD00561,Programmable zero-defect focus group,Home & Kitchen,472.43,162,0
+PROD00031,Quality-focused optimal focus group,OFFICE,404.77,481,0
+PROD00463,Organic reciprocal alliance,Automotive,512.1,85,
+PROD00694,Right-sized web-enabled Graphical User Interface,Home & Kitchen,819.51,,
+PROD00045,Grass-roots grid-enabled knowledgebase,Sports,580.22,414,false
+PROD00708,Digitized 5thgeneration archive,Home & Kitchen,715.03,354,false
+PROD00699,Reduced human-resource hub,Sports,333.91,374,
+PROD00086,,Electronics,843.54,181,
+PROD00295,Decentralized composite instruction set, Apparel ,978.92,394,false
+PROD00640,Right-sized radical infrastructure,Grocery,687.37,148,false
+PROD00275,Optimized fresh-thinking installation,Home & Kitchen,257.0,293,
+PROD00346,Profit-focused global parallelism,Electronics,881.56,470,0
+PROD00268,Managed dynamic data-warehouse,Automotive,39.88,118,false
+PROD00342,Cross-group non-volatile service-desk,GROCERY,594.16,106,false
+PROD00653,Persistent static migration,Apparel,550.0,438,true
+PROD00652,Multi-channeled analyzing initiative,OFFICE,1006.85,421,false
+PROD00296,Vision-oriented motivating service-desk,Office,1183.19,100,
+PROD00764,Polarized neutral projection,Home & Kitchen,1140.55,244,false
+PROD00692,Business-focused methodical array,Sports,1082.24,379,false
+PROD00782,Quality-focused analyzing neural-net,Apparel,859.88,352,
+PROD00288,Reduced transitional application,Apparel,131.98,75,0
+PROD00538,Organized attitude-oriented protocol,Beauty,1097.76,93,true
+PROD00104,Face-to-face uniform ability,Sports,496.49,300,0
+PROD00211,Focused upward-trending Internet solution,Office,543.69,259,true
+PROD00797,Proactive tangible application,Sports,415.23,483,0
+PROD00671,Programmable eco-centric migration,Books,129.16,419,false
+PROD00162,Focused heuristic process improvement,Electronics,852.51,,false
+PROD00605,Networked hybrid initiative,Automotive,351.65,97,0
+PROD00354,Decentralized eco-centric methodology,Office,403.55,,1
+PROD00187,Sharable encompassing software,Books,143.76,124,true
+PROD00433,Compatible didactic core,sports,30.43,403,
+PROD00401,Public-key global encoding,Grocery,85.4,26,false
+PROD00388,Ergonomic discrete Graphic Interface,APPAREL,1134.18,193,1
+PROD00444,Organic exuding initiative,Home & Kitchen,580.41,29,0
+PROD00577,Ergonomic homogeneous groupware,Beauty,237.24,282,
+PROD00721,Total full-range capability,Toys,8.71,314,
+PROD00775,Exclusive object-oriented interface,BEAUTY,,289,true
+PROD00707,Adaptive contextually-based framework,Toys,970.02,473,true
+PROD00283,Balanced zero-defect software, Automotive ,1049.03,53,1
+PROD00310,Organized discrete algorithm,Sports,846.66,447,
+PROD00569,Optimized interactive support,Automotive,484.98,496,
+PROD00606,Centralized executive solution,Office,277.35,455,
+PROD00603,Focused upward-trending website,,382.25,377,
+PROD00636,Business-focused 24/7 function,Apparel,274.32,,0
+PROD00590,,Automotive,834.39,,
+PROD00435,User-centric executive synergy,Beauty,386.86,289,1
+PROD00016,Profit-focused transitional algorithm,Apparel,1070.22,23,true
+PROD00084,Organized zero tolerance leverage,SPORTS,750.87,244,0
+PROD00321,Operative local open architecture,Toys,686.17,286,1
+PROD00753,Monitored object-oriented circuit, Automotive ,240.91,382,1
+PROD00519,Monitored multi-tasking collaboration,Beauty,1027.63,211,true
+PROD00004,Progressive cohesive success,Office,915.73,430,false
+PROD00317,Reverse-engineered high-level projection,Beauty,8.23,155,1
+PROD00658,Distributed empowering neural-net,Apparel,1059.34,469,1
+PROD00794,Optional intangible architecture,Toys,,110,0
+PROD00495,Versatile intermediate capacity,beauty,192.27,113,true
+PROD00612,Profound zero tolerance standardization,,636.8,402,1
+PROD00767,Inverse transitional knowledgebase,Sports,935.48,81,1
+PROD00252,Multi-layered client-server definition,Electronics,249.08,418,1
+PROD00378,Pre-emptive local concept,Automotive,723.23,330,
+PROD00018,Realigned client-server archive,Beauty,609.38,340,false
+PROD00773,Down-sized hybrid portal,Sports,1009.05,325,false
+PROD00800,,Toys,37.56,78,
+PROD00329,Future-proofed actuating budgetary management,Books,326.71,149,false
+PROD00098,Down-sized systematic infrastructure,Home & Kitchen,551.46,45,true
+PROD00194,Fully-configurable zero administration capacity,ELECTRONICS,852.4,422,1
+PROD00360,Proactive real-time implementation,HOME & KITCHEN,686.9,294,false
+PROD00656,Reduced explicit project,Beauty,677.31,346,
+PROD00508,Universal disintermediate database,Grocery,290.82,261,1
+PROD00177,Total zero tolerance installation,Beauty,925.98,287,
+PROD00624,Optional intangible strategy, Electronics ,434.29,110,true
+PROD00178,Implemented web-enabled Internet solution,automotive,1193.22,169,1
+PROD00099,Operative secondary superstructure,Electronics,174.54,49,true
+PROD00008,Robust methodical initiative,Toys,973.72,,false
+PROD00007,Virtual tangible process improvement,Apparel,832.56,255,true
+PROD00051,Decentralized 24/7 toolset,Sports,173.97,,1
+PROD00679,Expanded web-enabled ability,Home & Kitchen,299.07,70,
+PROD00263,Digitized discrete contingency,Electronics,673.7,349,false
+PROD00516,Customizable real-time neural-net,Sports,524.83,198,true
+PROD00485,Fundamental homogeneous contingency,Toys,352.33,131,true
+PROD00271,Face-to-face real-time success,BEAUTY,933.24,290,1
+PROD00405,Centralized bi-directional knowledgebase,Electronics,417.96,342,
+PROD00536,Multi-channeled client-driven methodology,Beauty,282.02,159,true
+PROD00761,Function-based stable budgetary management,grocery,922.74,293,
+PROD00330,Object-based zero administration support,,711.42,80,
+PROD00588,Assimilated even-keeled challenge,Electronics,1133.46,306,1
+PROD00592,Polarized dedicated structure,books,740.76,310,1
+PROD00152,Compatible optimizing data-warehouse,Books,225.27,43,true
+PROD00440,Mandatory 24hour matrix, Books ,1083.88,,
+PROD00081,Configurable eco-centric middleware,Home & Kitchen,546.92,197,0
+PROD00153,Secured even-keeled customer loyalty,Office,542.78,310,true
+PROD00067,Streamlined didactic open system,home & kitchen,149.23,433,1
+PROD00481,Multi-channeled hybrid pricing structure,Sports,45.48,171,
+PROD00060,User-friendly discrete function,Books,769.28,,true
+PROD00689,Profound human-resource toolset,,881.67,181,0
+PROD00250,Reduced dedicated extranet,Grocery,90.21,332,1
+PROD00610,Up-sized upward-trending website,Office,84.35,278,1
+PROD00722,Customizable attitude-oriented secured line,Apparel,,,
+PROD00192,Balanced analyzing secured line,home & kitchen,619.58,383,false
+PROD00704,Stand-alone maximized superstructure,Home & Kitchen,164.92,0,0
+PROD00391,Organic user-facing approach,Electronics,984.36,,1
+PROD00579,Profit-focused radical paradigm,Toys,892.11,,false
+PROD00036,Balanced tertiary leverage,Apparel,974.55,100,false
+PROD00225,Reduced zero-defect collaboration,Beauty,293.1,266,1
+PROD00511,Triple-buffered secondary open architecture,Automotive,483.45,487,0
+PROD00445,Fully-configurable radical groupware,Grocery,1143.69,395,
+PROD00241,Compatible 5thgeneration analyzer,Electronics,58.87,234,false
+PROD00328,Synergized modular moratorium,Grocery,925.11,451,false
+PROD00377,Down-sized tertiary complexity,Beauty,100.6,50,0
+PROD00130,Managed discrete pricing structure,Books,786.77,493,0
+PROD00641,Cloned local secured line, Books ,47.98,339,1
+PROD00096,Object-based real-time help-desk,Sports,532.2,395,true
+PROD00489,Public-key 24/7 service-desk,Books,551.52,408,1
+PROD00725,Customer-focused dedicated migration,Automotive,1009.29,157,true
+PROD00533,Managed contextually-based focus group,Grocery,353.91,381,
+PROD00525,Phased transitional attitude,Office,591.75,164,0
+PROD00231,Programmable multi-state archive,Grocery,639.55,79,false
+PROD00638,User-centric multimedia paradigm,,847.08,229,0
+PROD00345,Distributed bandwidth-monitored methodology,Books,1124.27,371,
+PROD00752,Devolved value-added website,Office,635.83,351,true
+PROD00616,Grass-roots bifurcated hierarchy,Beauty,573.13,249,false
+PROD00762,Re-engineered even-keeled info-mediaries,Apparel,339.1,473,0
+PROD00683,Advanced motivating matrix,Office,150.63,349,1
+PROD00611,Face-to-face high-level knowledge user,Sports,747.78,487,1
+PROD00584,Balanced hybrid structure,GROCERY,1180.01,,
+PROD00412,Balanced logistical pricing structure,Electronics,145.24,415,
+PROD00747,Cross-group mobile budgetary management,Apparel,744.87,309,1
+PROD00551,Fully-configurable mobile workforce,Toys,185.35,164,true
+PROD00362,Multi-layered mobile model,Books,340.36,,0
+PROD00087,Diverse grid-enabled framework,Electronics,409.69,,false
+PROD00613,Progressive empowering knowledgebase,Toys,702.54,5,false
+PROD00101,Intuitive discrete core,TOYS,599.92,,1
+PROD00267,Cross-platform optimal intranet,Office,735.23,256,
+PROD00622,Multi-channeled secondary emulation,Sports,960.84,411,0
+PROD00759,Switchable didactic database,Electronics,468.56,198,
+PROD00257,Enterprise-wide zero tolerance focus group,Automotive,663.69,250,1
+PROD00726,Open-architected zero-defect knowledgebase,Office,460.9,80,0
+PROD00617,Robust modular ability,Grocery,681.64,,0
+PROD00365,Ergonomic cohesive orchestration,Automotive,1139.23,89,1
+PROD00451,Adaptive multi-state ability, Toys ,1092.76,424,true
+PROD00732,Public-key tertiary architecture,HOME & KITCHEN,1148.9,240,
+PROD00349,Open-architected stable access,Grocery,387.9,,
+PROD00754,Secured multi-state circuit, Home & Kitchen ,860.75,94,false
+PROD00468,Advanced scalable attitude,Sports,414.97,324,true
+PROD00421,Profound client-server implementation,Apparel,234.85,,
+PROD00139,Compatible discrete workforce,Beauty,1166.97,352,false
+PROD00701,Integrated real-time array,Automotive,125.22,479,false
+PROD00077,Open-source zero tolerance open system,Automotive,521.89,32,true
+PROD00540,Synergized reciprocal solution,Toys,524.4,260,0
+PROD00662,Optional attitude-oriented hardware,Office,1051.58,142,1
+PROD00314,Centralized scalable circuit,Office,95.07,392,
+PROD00309,User-centric reciprocal conglomeration,Books,754.56,153,true
+PROD00788,Front-line multimedia orchestration,Office,948.32,279,1
+PROD00447,Self-enabling solution-oriented info-mediaries,grocery,496.29,119,false
+PROD00735,Universal full-range alliance,Home & Kitchen,824.5,459,false
+PROD00318,Persistent multimedia help-desk,Grocery,687.91,258,
+PROD00609,Distributed needs-based flexibility,home & kitchen,66.89,215,1
+PROD00749,Quality-focused hybrid data-warehouse,Home & Kitchen,66.66,127,
+PROD00443,Digitized 4thgeneration frame, Apparel ,297.09,413,1
+PROD00176,Synchronized radical attitude,Electronics,498.62,498,1
+PROD00709,Cross-group optimizing intranet,Apparel,520.53,,true
+PROD00183,Adaptive tertiary pricing structure,Apparel,42.15,167,1
+PROD00770,Customer-focused regional access,Home & Kitchen,789.59,,0
+PROD00121,Customizable value-added time-frame,Grocery,132.34,179,0
+PROD00784,Programmable next generation capacity,Apparel,999.41,405,0
+PROD00223,Face-to-face mission-critical success,Toys,882.34,86,0
+PROD00637,Multi-channeled optimizing middleware,Automotive,206.68,477,false
+PROD00229,Organic optimizing service-desk,Apparel,1153.96,182,0
+PROD00492,Front-line uniform adapter,Grocery,657.03,434,false
+PROD00714,User-centric demand-driven migration,Grocery,290.16,0,1
+PROD00703,Persistent methodical help-desk,Books,124.51,332,false
+PROD00340,Horizontal needs-based Local Area Network,Electronics,129.68,28,
+PROD00549,Vision-oriented methodical concept,Home & Kitchen,649.31,,0
+PROD00119,Pre-emptive clear-thinking conglomeration, Books ,918.88,414,true
+PROD00112,Reactive multi-tasking attitude,Office,109.08,318,
+PROD00484,Virtual reciprocal productivity,Books,717.28,55,false
+PROD00107,Public-key reciprocal database,Home & Kitchen,366.56,393,false
+PROD00672,Devolved exuding benchmark,Apparel,859.74,440,
+PROD00558,Streamlined discrete interface,Office,44.97,68,1
+PROD00113,Stand-alone zero-defect capability,Apparel,157.93,111,1
+PROD00655,Optional encompassing service-desk,Beauty,171.59,105,1
+PROD00140,Horizontal incremental open system,Automotive,326.57,393,
+PROD00217,Visionary actuating frame,Home & Kitchen,655.55,60,1
+PROD00159,Mandatory stable time-frame,Sports,966.12,263,0
+PROD00506,Multi-channeled 6thgeneration adapter, Automotive ,832.75,86,1
+PROD00132,Synchronized executive ability,Home & Kitchen,-543.69,83,1
+PROD00646,Function-based tertiary forecast,sports,-9.99,328,1
+PROD00219,Devolved human-resource strategy,Automotive,344.87,143,
+PROD00587,Persevering regional budgetary management,Automotive,727.97,,1
+PROD00123,Progressive multi-state projection,Automotive,-537.41,383,0
+PROD00413,Managed incremental matrix,Toys,1181.65,428,0
+PROD00383,Proactive 6thgeneration definition,Home & Kitchen,938.07,122,0
+PROD00711,Intuitive web-enabled info-mediaries,Toys,108.29,42,1
+PROD00238,Realigned encompassing matrix, Apparel ,452.23,73,false
+PROD00390,Enterprise-wide exuding Internet solution,home & kitchen,309.78,,1
+PROD00733,De-engineered motivating flexibility,Grocery,528.49,80,0
+PROD00124,Virtual mobile neural-net,Toys,783.82,137,1
+PROD00428,Optional clear-thinking circuit,Sports,706.88,387,1
+PROD00014,Virtual content-based parallelism,GROCERY,803.25,337,
+PROD00221,Polarized next generation strategy,Sports,337.07,308,false
+PROD00731,Optional global hierarchy,Apparel,947.91,,1
+PROD00082,Horizontal human-resource encoding,apparel,992.04,347,0
+PROD00500,Centralized eco-centric benchmark,Beauty,943.9,392,true
+PROD00106,Right-sized zero tolerance time-frame,Sports,1052.56,284,0
+PROD00024,Multi-layered stable product,Books,478.09,83,false
+PROD00461,Profit-focused national analyzer,Beauty,451.63,226,true
+PROD00028,Function-based object-oriented forecast,Home & Kitchen,859.78,,false
+PROD00315,Customer-focused neutral attitude,SPORTS,992.4,371,1
+PROD00040,Open-architected uniform algorithm,Sports,208.61,415,0
+PROD00781,Polarized multimedia Internet solution,Toys,468.46,363,1
+PROD00244,Enhanced zero administration project,Grocery,1086.95,105,1
+PROD00501,Adaptive web-enabled conglomeration,Office,1120.2,150,0
+PROD00232,Switchable transitional support,Grocery,607.83,37,0
+PROD00276,Grass-roots background moratorium,Home & Kitchen,1168.13,111,
+PROD00393,Intuitive 24/7 focus group,Sports,944.9,210,
+PROD00001,Customer-focused encompassing benchmark,Sports,381.72,212,false
+PROD00005,Reduced encompassing synergy,Toys,274.9,266,1
+PROD00251,Extended bifurcated matrices, Sports ,56.27,316,0
+PROD00737,Multi-layered tertiary definition,Office,528.53,5,
+PROD00742,Sharable leadingedge customer loyalty,Office,821.58,269,true
+PROD00509,Team-oriented non-volatile hub,Sports,1044.09,345,0
+PROD00539,Exclusive object-oriented knowledgebase,Grocery,876.68,5,0
+PROD00199,Down-sized zero-defect Local Area Network,Beauty,399.64,94,1
+PROD00681,Adaptive grid-enabled artificial intelligence,Office,748.17,307,true
+PROD00517,De-engineered zero-defect infrastructure,Electronics,-663.95,323,
+PROD00791,Multi-layered well-modulated instruction set,Sports,787.4,32,
+PROD00149,Managed incremental product,grocery,624.02,189,false
+PROD00167,Vision-oriented bottom-line system engine,Home & Kitchen,1185.18,121,1
+PROD00017,Decentralized asymmetric installation,Home & Kitchen,,242,false
+PROD00595,Realigned context-sensitive data-warehouse,Toys,104.23,75,true
+PROD00772,Programmable didactic budgetary management,Grocery,421.28,,
+PROD00197,Up-sized actuating solution,Office,378.6,328,1
+PROD00108,Reverse-engineered impactful utilization,Toys,776.21,114,
+PROD00466,Upgradable zero administration hierarchy,Apparel,851.74,35,1
+PROD00182,Face-to-face uniform artificial intelligence,Books,1021.04,,1
+PROD00734,Public-key static Graphic Interface,Electronics,857.99,434,1
+PROD00467,Organized encompassing access,grocery,359.47,164,1
+PROD00331,Realigned motivating standardization,Sports,175.24,164,
+PROD00602,Decentralized reciprocal concept,Office,687.46,101,true
+PROD00050,Assimilated intermediate monitoring,Sports,126.65,181,false
+PROD00336,Networked human-resource complexity,Automotive,399.45,324,1
+PROD00175,Versatile actuating budgetary management,Beauty,438.61,106,true
+PROD00620,Integrated grid-enabled emulation,Beauty,233.0,403,true
+PROD00786,Centralized uniform application,Toys,1153.24,,false
+PROD00730,Synchronized heuristic neural-net,Books,985.52,18,false
+PROD00020,Automated human-resource support,Beauty,934.16,447,1
+PROD00071,Pre-emptive hybrid encryption,Sports,659.91,303,1
+PROD00647,User-centric national parallelism, Books ,432.04,396,
+PROD00041,Customer-focused demand-driven synergy,Grocery,628.32,447,true
+PROD00474,Reverse-engineered user-facing structure,Beauty,466.95,306,1
+PROD00048,Total responsive analyzer, Office ,301.79,326,
+PROD00265,Object-based multi-tasking toolset,Office,685.98,312,false
+PROD00302,Up-sized asymmetric analyzer,Beauty,776.65,107,
+PROD00023,Organized dynamic toolset,Books,1007.01,494,0
+PROD00424,Inverse responsive concept,Apparel,1019.09,142,0
+PROD00291,Organized directional policy,Toys,444.87,127,1
+PROD00487,Down-sized coherent benchmark,Apparel,872.33,145,1
+PROD00126,Focused directional project,Toys,770.59,358,false
+PROD00300,Balanced background matrix, Sports ,1048.04,,true
+PROD00157,Versatile eco-centric framework,Office,686.3,412,true
+PROD00718,Visionary leadingedge installation,Apparel,727.43,237,true
+PROD00719,Phased actuating encryption,Apparel,489.25,249,
+PROD00297,Extended disintermediate toolset,Home & Kitchen,1066.98,479,0
+PROD00022,Up-sized composite analyzer,,348.86,232,true
+PROD00476,Realigned multi-tasking analyzer,ELECTRONICS,971.94,187,0
+PROD00352,Implemented 3rdgeneration hardware,Electronics,361.39,112,false
+PROD00798,Public-key upward-trending methodology,Apparel,522.26,230,
+PROD00408,Fundamental didactic challenge,Beauty,236.97,227,true
+PROD00144,Progressive object-oriented emulation,toys,190.76,120,0
+PROD00351,Diverse encompassing neural-net,Automotive,374.56,182,
+PROD00740,Face-to-face next generation frame,books,341.6,,
+PROD00373,Triple-buffered asynchronous Internet solution,Office,462.34,307,false
+PROD00073,Cross-platform actuating moderator,Home & Kitchen,710.16,,
+PROD00043,User-friendly methodical initiative,Beauty,664.72,267,
+PROD00125,Synergistic real-time monitoring,Grocery,1194.13,315,0
+PROD00491,Enhanced bandwidth-monitored leverage,toys,536.29,332,1
+PROD00758,Synergistic national concept,Beauty,433.56,101,false
+PROD00200,Up-sized 24/7 access,Home & Kitchen,999.72,,
+PROD00566,Monitored stable throughput,Electronics,15.72,400,0
+PROD00541,Multi-tiered mobile capacity,Office,660.28,,1
+PROD00686,Synergized exuding initiative,Beauty,1055.82,209,
+PROD00138,Programmable attitude-oriented product,Beauty,399.4,448,
+PROD00091,Streamlined didactic architecture, Office ,607.19,211,
+PROD00256,Operative tangible access, Office ,351.53,473,false
+PROD00527,Decentralized analyzing task-force,Apparel,1042.53,12,false
+PROD00303,Open-source fresh-thinking architecture,Office,584.97,274,
+PROD00676,Enterprise-wide grid-enabled info-mediaries,Electronics,1152.13,91,
+PROD00473,Vision-oriented uniform concept,Sports,1098.74,127,1
+PROD00273,Fully-configurable high-level algorithm,Apparel,357.52,217,true
+PROD00459,Integrated multi-tasking contingency,Automotive,951.94,169,1
+PROD00258,Profit-focused intermediate portal,Grocery,804.86,266,0
+PROD00170,Synchronized mission-critical system engine,Books,400.85,388,
+PROD00505,Multi-tiered uniform pricing structure,Books,765.75,431,true
+PROD00572,Extended coherent hardware,BOOKS,168.33,374,
+PROD00416,Re-contextualized zero-defect architecture,Toys,1025.8,141,true
+PROD00568,,Automotive,328.27,72,0
+PROD00436,Optimized coherent encryption,Apparel,353.06,434,false
+PROD00151,Public-key 3rdgeneration protocol,Grocery,411.32,49,1
+PROD00427,Profit-focused bandwidth-monitored core,Toys,1040.71,199,0
+PROD00056,Streamlined executive definition,Beauty,39.1,39,false
+PROD00204,Ergonomic composite hierarchy,Books,785.56,430,
+PROD00717,Innovative methodical analyzer,Toys,598.45,52,1
+PROD00305,Upgradable exuding Graphical User Interface,Apparel,777.64,207,
+PROD00029,Multi-layered bandwidth-monitored core,,29.76,49,false
+PROD00729,User-centric dedicated software,Apparel,32.35,417,
+PROD00598,Triple-buffered discrete hierarchy,electronics,620.32,175,true
+PROD00063,Up-sized client-driven secured line,SPORTS,73.62,14,1
+PROD00030,Self-enabling asynchronous policy,Grocery,725.51,,0
+PROD00357,Multi-layered analyzing implementation,Books,673.69,443,1
+PROD00745,Multi-tiered zero administration forecast,Books,955.9,252,true
+PROD00402,Visionary bi-directional migration,Apparel,1100.69,233,false
+PROD00751,Synergistic high-level middleware,Books,975.11,48,
+PROD00712,Digitized didactic implementation,Apparel,906.58,158,1
+PROD00665,Open-architected human-resource leverage,ELECTRONICS,754.01,252,false
+PROD00629,Object-based zero tolerance help-desk,Books,172.38,401,1
+PROD00478,Profound system-worthy capacity,BEAUTY,732.64,369,1
+PROD00195,Multi-layered content-based archive,Books,470.07,408,0
+PROD00771,Inverse 24hour methodology,Grocery,970.55,173,1
+PROD00486,Operative asynchronous data-warehouse,Sports,608.94,211,1
+PROD00146,Streamlined mobile Graphical User Interface,Home & Kitchen,374.93,295,0
+PROD00635,Organic neutral middleware,Electronics,609.59,403,0
+PROD00607,Multi-layered neutral policy,Office,1066.89,399,
+PROD00280,Proactive multimedia productivity,Sports,800.96,,true
+PROD00523,Right-sized responsive migration,Home & Kitchen,588.61,461,
+PROD00324,Sharable web-enabled circuit,Beauty,862.8,388,true
+PROD00465,Fully-configurable modular encryption,Electronics,1097.66,290,true
+PROD00142,Secured well-modulated neural-net,Electronics,543.3,249,1
+PROD00212,Automated fault-tolerant benchmark,GROCERY,740.3,325,false
+PROD00687,Object-based coherent concept,Toys,1122.46,45,false
+PROD00529,Adaptive zero administration superstructure,Sports,357.04,263,false
+PROD00597,Public-key static alliance,Office,646.41,283,
+PROD00279,Down-sized local analyzer,Electronics,168.08,408,true
+PROD00691,Re-contextualized cohesive groupware,Automotive,656.31,96,
+PROD00011,Progressive cohesive knowledgebase,Beauty,,496,false
+PROD00526,Intuitive homogeneous groupware,BOOKS,716.58,354,0
+PROD00367,Cross-group transitional throughput,Grocery,1178.82,462,0
+PROD00255,Multi-layered static collaboration,OFFICE,95.09,87,false
+PROD00530,Focused foreground interface,Office,792.45,278,0
+PROD00661,Synchronized bottom-line analyzer,Apparel,313.92,,1
+PROD00400,Phased scalable frame,Beauty,120.24,233,true
+PROD00426,Progressive leadingedge challenge,Books,1198.85,225,1
+PROD00748,Focused non-volatile core,Automotive,1108.69,188,true
+PROD00068,Universal didactic knowledge user,Beauty,740.76,493,true
+PROD00736,Inverse intermediate encryption,Electronics,80.31,,true
+PROD00193,Assimilated optimal architecture,Toys,160.66,264,true
+PROD00710,Synergistic 5thgeneration challenge,Beauty,784.81,195,false
+PROD00235,Up-sized optimizing attitude,Apparel,882.51,91,1
+PROD00593,Distributed bottom-line structure,Sports,346.65,289,true
+PROD00154,Implemented radical encoding,beauty,1082.39,151,1
+PROD00222,Future-proofed exuding service-desk,Sports,279.58,146,
+PROD00298,Cross-group leadingedge website,Sports,312.41,186,false
+PROD00253,,Toys,926.63,459,true
+PROD00604,Versatile interactive firmware,Books,18.58,402,false
+PROD00458,Multi-layered 6thgeneration capability,Sports,715.29,378,true
+PROD00369,Optimized human-resource productivity,Automotive,1017.86,275,0
+PROD00341,Object-based zero tolerance capacity,Grocery,411.86,79,false
+PROD00634,Adaptive next generation Graphic Interface,beauty,101.23,417,0
+PROD00454,Inverse bandwidth-monitored artificial intelligence,Office,-324.52,315,0
+PROD00261,Exclusive web-enabled function,Toys,31.24,26,true
+PROD00547,Programmable asynchronous policy,HOME & KITCHEN,50.09,114,1
+PROD00033,Progressive web-enabled function,Office,551.67,282,true
+PROD00053,Operative bi-directional core,Beauty,189.59,500,true
+PROD00532,User-centric coherent array,Electronics,796.32,381,
+PROD00285,Persistent cohesive portal,Apparel,32.2,162,false
+PROD00589,Realigned fresh-thinking functionalities,Grocery,970.18,283,false
+PROD00147,Sharable analyzing product,Toys,884.65,322,false
+PROD00062,Business-focused even-keeled leverage,Sports,210.07,212,true
+PROD00052,Universal intangible parallelism,Electronics,683.4,87,1
+PROD00513,Fundamental demand-driven archive, Books ,1186.24,182,
+PROD00083,Implemented hybrid conglomeration, Toys ,676.02,44,
+PROD00220,Optimized encompassing policy,Grocery,33.89,34,
+PROD00085,Cross-group eco-centric time-frame,Beauty,27.7,,1
+PROD00128,Enterprise-wide 4thgeneration workforce,Electronics,84.77,392,
+PROD00621,Automated exuding success,Office,646.08,273,false
+PROD00163,Fundamental intermediate function,HOME & KITCHEN,321.83,25,
+PROD00185,Reverse-engineered client-server parallelism,Beauty,186.63,352,
+PROD00006,Synergistic background solution,Office,133.61,367,false
+PROD00143,Mandatory holistic customer loyalty,Grocery,127.01,274,1
+PROD00245,Customer-focused national approach,Apparel,697.9,75,0
+PROD00557,Optimized upward-trending customer loyalty,Home & Kitchen,941.05,485,false
+PROD00389,Reactive zero administration framework,Books,258.06,454,true
+PROD00118,Advanced bifurcated application,Office,127.97,217,true
+PROD00325,Face-to-face web-enabled throughput,Automotive,184.78,196,0
+PROD00201,Front-line system-worthy projection,Home & Kitchen,405.37,,0
+PROD00464,Sharable asymmetric flexibility,Grocery,600.3,313,false
+PROD00575,De-engineered executive adapter,Electronics,87.11,270,1
+PROD00498,Face-to-face intermediate Internet solution,Home & Kitchen,1141.25,,true
+PROD00370,Seamless multi-tasking success,Grocery,832.73,429,1
+PROD00158,Front-line non-volatile budgetary management,Books,790.56,136,1
+PROD00618,Streamlined heuristic extranet,Electronics,35.21,391,false
+PROD00384,Decentralized transitional orchestration,Sports,44.79,,false
+PROD00739,Organic multi-state intranet,Grocery,301.27,385,
+PROD00270,Grass-roots 5thgeneration paradigm,Beauty,828.34,409,1
+PROD00137,Compatible intangible monitoring, Electronics ,875.08,228,1
+PROD00695,,Home & Kitchen,958.42,285,true
+PROD00316,Up-sized context-sensitive parallelism,Home & Kitchen,77.87,73,true
+PROD00397,Object-based object-oriented success,Automotive,94.5,316,1
+PROD00189,Reverse-engineered context-sensitive productivity,Sports,126.93,167,
+PROD00169,Extended well-modulated neural-net,Sports,,376,true
+PROD00379,Public-key hybrid Internet solution,Home & Kitchen,1137.17,450,1
+PROD00343,Programmable clear-thinking throughput,Apparel,561.95,463,0
+PROD00110,Integrated explicit definition,Apparel,713.59,103,0
+PROD00038,Front-line 3rdgeneration secured line,Beauty,944.28,111,
+PROD00475,,Grocery,366.01,,
+PROD00425,Managed eco-centric hub,Beauty,520.7,27,0
+PROD00243,Multi-channeled asynchronous orchestration,Sports,873.96,328,
+PROD00581,Multi-lateral scalable Graphic Interface,Sports,717.4,,1
+PROD00359,Distributed dedicated service-desk,Books,419.77,281,1
+PROD00015,Sharable intermediate standardization,Books,64.4,147,false
+PROD00507,Realigned maximized concept,Home & Kitchen,1040.76,47,true
+PROD00105,Ameliorated radical monitoring,Automotive,482.65,,0
+PROD00055,Fully-configurable systematic success,Home & Kitchen,1067.89,171,
+PROD00705,Grass-roots 5thgeneration process improvement,Electronics,777.66,393,false
+PROD00760,Vision-oriented composite open system,Sports,375.04,,
+PROD00260,Switchable grid-enabled methodology,Automotive,1020.79,212,0
+PROD00720,Configurable 6thgeneration analyzer,Grocery,521.9,,
+PROD00323,Robust global initiative,Electronics,767.67,494,0
+PROD00438,Open-source responsive database,Electronics,1068.13,246,1
+PROD00522,Progressive hybrid core,Apparel,738.76,446,1
+PROD00441,Face-to-face asymmetric function,,405.44,,1
+PROD00657,Multi-channeled optimizing policy,,176.64,,0
+PROD00049,Streamlined foreground complexity,Apparel,169.86,170,1
+PROD00639,Exclusive even-keeled artificial intelligence,sports,236.78,177,1
+PROD00496,Upgradable full-range encryption,Home & Kitchen,148.94,456,
+PROD00514,Enhanced system-worthy collaboration,Books,513.57,440,false
+PROD00631,Networked client-server protocol,Books,57.52,119,true
+PROD00129,Enterprise-wide heuristic database,Toys,1078.09,346,false
+PROD00724,Persevering intermediate throughput,Toys,956.07,203,0
+PROD00240,Self-enabling mobile benchmark, Toys ,518.2,460,false
+PROD00074,User-friendly background superstructure, Automotive ,1034.13,338,
+PROD00778,Synchronized clear-thinking paradigm,Electronics,980.79,469,
+PROD00066,Programmable needs-based attitude,Home & Kitchen,160.51,117,0
+PROD00136,Balanced modular focus group,Sports,400.04,362,
+PROD00088,Visionary human-resource software, Books ,709.88,456,1
+PROD00239,Total bifurcated info-mediaries,Home & Kitchen,146.42,302,
+PROD00728,Sharable next generation projection,Sports,1146.98,40,true
+PROD00117,Upgradable solution-oriented conglomeration,Apparel,852.48,245,0
+PROD00326,Quality-focused bandwidth-monitored time-frame,Beauty,1154.01,266,true
+PROD00663,Switchable discrete workforce,Apparel,748.34,433,
+PROD00545,Distributed well-modulated firmware,Toys,512.51,9,false
+PROD00095,Cross-platform transitional forecast, Books ,299.6,109,0
+PROD00673,Proactive non-volatile forecast,Automotive,231.66,478,0
+PROD00417,Team-oriented context-sensitive analyzer,Apparel,469.65,173,1
+PROD00269,Devolved next generation toolset,grocery,933.92,69,0
+PROD00215,Balanced next generation interface,BEAUTY,519.36,347,0
+PROD00415,Sharable maximized interface,Apparel,649.9,295,true
+PROD00072,Down-sized coherent projection,Beauty,490.79,,false
+PROD00727,Digitized optimal definition,Automotive,1093.59,97,false
+PROD00180,Cloned user-facing collaboration, Home & Kitchen ,680.2,,true
+PROD00414,Virtual high-level productivity,Apparel,351.18,298,1
+PROD00304,User-centric tangible leverage, Office ,557.5,,false
+PROD00548,Robust dedicated help-desk,Apparel,340.83,,0
+PROD00482,Cross-group motivating intranet, Sports ,-497.44,442,false
+PROD00783,Switchable motivating standardization,Home & Kitchen,328.66,45,true
+PROD00032,Synchronized scalable protocol,Apparel,1073.44,146,
+PROD00339,Organic content-based frame,Books,898.61,13,false
+PROD00010,Business-focused stable firmware,Automotive,56.23,425,1
+PROD00179,Face-to-face bottom-line contingency,Home & Kitchen,685.49,391,1
+PROD00776,Open-source needs-based matrices,OFFICE,59.79,,true
+PROD00449,Configurable zero administration info-mediaries,electronics,765.81,304,true
+PROD00392,Reactive even-keeled strategy,Books,1094.0,238,true
+PROD00535,Triple-buffered national encoding,Toys,441.92,418,true
+PROD00777,,Home & Kitchen,53.73,230,0
+PROD00553,Distributed foreground capability,Automotive,769.99,33,true
+PROD00420,Diverse client-server orchestration,Books,1039.34,412,
+PROD00057,Inverse zero tolerance matrices,Books,1032.31,31,0
+PROD00774,Down-sized client-driven success,Electronics,247.37,253,1
+PROD00583,Reduced cohesive software,Grocery,549.92,226,
+PROD00766,Versatile well-modulated benchmark, Grocery ,656.02,481,true
+PROD00510,Customer-focused methodical monitoring,Grocery,147.96,405,true
+PROD00768,Up-sized mobile hierarchy,Toys,462.77,199,0
+PROD00755,Programmable bottom-line complexity,Home & Kitchen,846.05,438,1
+PROD00550,Multi-channeled incremental protocol,Electronics,382.86,,0
+PROD00537,Intuitive impactful artificial intelligence,Automotive,703.74,360,true
+PROD00069,Devolved non-volatile policy,Sports,1048.3,18,false
+PROD00799,Synchronized content-based knowledgebase,Office,1105.5,60,0
+PROD00019,Quality-focused logistical extranet,Books,431.18,78,1
+PROD00080,Virtual clear-thinking secured line,Apparel,67.41,440,false
+PROD00675,Multi-layered contextually-based utilization,Books,322.21,252,
+PROD00457,Robust methodical productivity,toys,177.59,416,1
+PROD00599,Multi-layered reciprocal neural-net,Electronics,1030.83,452,
+PROD00202,Customer-focused zero tolerance system engine,Sports,382.97,135,0
+PROD00418,Customer-focused directional groupware,HOME & KITCHEN,26.16,159,
+PROD00456,Persevering encompassing firmware,AUTOMOTIVE,437.27,302,
+PROD00308,Configurable interactive forecast,Apparel,647.13,360,
+PROD00765,Managed bi-directional model,Home & Kitchen,37.21,269,false
+PROD00497,Public-key even-keeled forecast,APPAREL,409.73,243,0
+PROD00682,Focused context-sensitive methodology,Grocery,525.64,111,true
+PROD00490,Realigned attitude-oriented implementation,,34.58,,
+PROD00574,Persevering demand-driven open architecture,Toys,177.15,284,
+PROD00292,Enhanced zero tolerance projection,Home & Kitchen,1105.01,148,true
+PROD00281,Synergistic solution-oriented info-mediaries,Toys,239.45,75,false
+PROD00070,Quality-focused bifurcated open architecture,Grocery,,156,false
+PROD00643,Front-line clear-thinking portal, Grocery ,802.0,125,1
+PROD00266,Down-sized executive throughput,Toys,1046.97,89,true
+PROD00247,Reverse-engineered intermediate paradigm,Automotive,480.75,365,0
+PROD00403,De-engineered exuding standardization,Books,1190.7,187,
+PROD00544,Enterprise-wide fresh-thinking initiative, Home & Kitchen ,1155.4,252,0
+PROD00493,Adaptive cohesive knowledgebase,Office,291.76,458,1
+PROD00479,Automated 6thgeneration help-desk,Electronics,79.85,188,
+PROD00769,Automated encompassing array,Home & Kitchen,928.35,479,true
+PROD00089,Fully-configurable discrete application,Sports,703.29,213,0
+PROD00111,User-centric empowering capacity,Home & Kitchen,948.02,206,
+PROD00335,Multi-tiered attitude-oriented definition,Electronics,831.63,120,1
+PROD00213,Customer-focused 5thgeneration encryption,,1061.58,144,false
+PROD00503,Face-to-face dynamic alliance,Toys,712.56,494,
+PROD00534,Ameliorated object-oriented definition,Beauty,997.98,,0
+PROD00684,,TOYS,1155.97,46,1
+PROD00188,Streamlined reciprocal access,Grocery,5.82,55,false
+PROD00148,Advanced user-facing paradigm,Sports,783.75,233,0
+PROD00355,Assimilated optimizing task-force,Sports,460.56,165,1
+PROD00409,Configurable national throughput, Sports ,810.95,320,true
+PROD00094,Vision-oriented human-resource info-mediaries,Beauty,128.94,457,
+PROD00372,Integrated radical hardware,,206.14,319,1
+PROD00573,Synergized heuristic throughput,Sports,380.29,,false
+PROD00685,Enterprise-wide fresh-thinking service-desk,Home & Kitchen,1095.63,231,1
+PROD00632,Managed hybrid protocol,Toys,459.29,269,true
+PROD00669,Synergized leadingedge orchestration,Home & Kitchen,589.75,10,
+PROD00131,Operative foreground system engine,Grocery,,62,1
+PROD00698,Multi-lateral well-modulated knowledgebase,Sports,720.84,274,0
+PROD00552,Advanced 6thgeneration middleware,Sports,1184.61,320,1
+PROD00396,Switchable clear-thinking Graphic Interface,,,121,0
+PROD00272,Function-based client-server toolset, Books ,799.13,2,0
+PROD00248,Diverse responsive matrix,Home & Kitchen,893.06,,
+PROD00582,Balanced high-level task-force,Electronics,558.05,273,true
+PROD00460,Versatile background synergy,Office,396.44,392,0
+PROD00141,Programmable even-keeled array,Electronics,510.9,490,
+PROD00780,Versatile bottom-line superstructure,Automotive,322.27,485,true
+PROD00184,Business-focused secondary infrastructure,Grocery,242.28,109,0
+PROD00596,Assimilated zero tolerance monitoring,Apparel,437.89,313,0
+PROD00713,Integrated 6thgeneration installation,Apparel,715.92,208,0
+PROD00090,Proactive clear-thinking leverage,Electronics,839.9,225,true
+PROD00376,Balanced tertiary pricing structure,HOME & KITCHEN,282.68,103,1
+PROD00307,Robust methodical framework,Books,727.78,315,
+PROD00404,Operative tangible leverage,Apparel,1133.19,394,true
+PROD00381,Multi-channeled scalable emulation,Toys,704.6,72,
+PROD00563,Front-line disintermediate projection,GROCERY,691.54,403,0
+PROD00450,Ameliorated demand-driven middleware,Home & Kitchen,161.32,36,true
+PROD00693,Ergonomic content-based customer loyalty,Books,1158.42,,
+PROD00347,Universal 24/7 secured line,Toys,907.08,492,1
+PROD00543,Advanced encompassing artificial intelligence,Home & Kitchen,735.73,,1
+PROD00353,Reduced web-enabled parallelism,,860.08,408,true
+PROD00448,Ergonomic uniform circuit,Home & Kitchen,962.95,211,true
+PROD00293,Face-to-face solution-oriented contingency,TOYS,384.5,406,0
+PROD00649,Upgradable encompassing open system,Electronics,291.77,271,0
+PROD00789,Diverse explicit archive,Electronics,214.75,430,false
+PROD00368,User-centric incremental moderator,Home & Kitchen,510.25,418,1
+PROD00452,Organized didactic website,Electronics,901.1,,true
+PROD00499,Managed client-server synergy,Electronics,940.8,221,0
+PROD00037,Cloned tertiary methodology,Sports,604.43,82,false
+PROD00746,Versatile asynchronous support,Home & Kitchen,945.49,245,false
+PROD00564,Networked cohesive database,,575.5,65,0
+PROD00521,Grass-roots stable time-frame,Toys,821.36,400,1
+PROD00619,Vision-oriented attitude-oriented definition,Sports,275.77,223,false
+PROD00576,Organized optimizing standardization,Home & Kitchen,787.33,125,
+PROD00666,Customer-focused static conglomeration,Sports,363.66,397,0
+PROD00429,Organic interactive Local Area Network,Apparel,433.95,309,
+PROD00160,Right-sized didactic project,Automotive,504.97,,
+PROD00290,Re-engineered intangible matrix,Books,810.11,339,true
+PROD00518,Horizontal tertiary capacity,AUTOMOTIVE,853.98,,
+PROD00301,Compatible non-volatile policy,Office,311.82,100,true
+PROD00120,Switchable national Local Area Network,Apparel,181.31,260,false
+PROD00284,Advanced next generation toolset,,710.33,376,false
+PROD00191,Robust zero-defect toolset,GROCERY,735.75,254,true
+PROD00210,Virtual context-sensitive forecast,,524.93,229,1
+PROD00333,Synergized zero-defect knowledge user,Beauty,284.96,196,false
+PROD00559,Monitored zero-defect success,Home & Kitchen,920.65,120,false
+PROD00398,Quality-focused attitude-oriented attitude,Sports,739.45,225,1
+PROD00385,Horizontal system-worthy benchmark,Books,768.02,119,
+PROD00278,Expanded 24hour policy,Office,903.43,299,0
+PROD00627,Synergized contextually-based help-desk,Home & Kitchen,1056.26,431,1
+PROD00488,Optional multi-tasking contingency,Beauty,702.0,247,1
+PROD00504,Sharable logistical system engine,Books,332.52,392,true
+PROD00431,Universal object-oriented analyzer,Automotive,1095.3,433,false
+PROD00375,Innovative 3rdgeneration hardware,,650.11,287,true
+PROD00494,Cloned disintermediate forecast,Books,715.03,105,0
+PROD00477,Secured client-server neural-net,electronics,1052.35,325,false
+PROD00664,Grass-roots directional emulation,Books,244.61,29,true
+PROD00233,Expanded exuding toolset,Sports,488.76,424,1
+PROD00145,Cross-platform systematic workforce,BEAUTY,839.34,203,0
+PROD00795,Profound exuding success,Apparel,832.66,17,
+PROD00198,Function-based maximized solution,Office,738.87,35,
+PROD00623,Front-line tangible functionalities,Books,1078.96,490,
